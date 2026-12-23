@@ -1,0 +1,6 @@
+{
+  // Mirror the build config at the project root so editors/IDEs pick up the
+  // same ES2022 target/lib instead of falling back to legacy defaults.
+  "extends": "./config/tsconfig.json",
+  "include": ["src/**/*.ts", "scripts/**/*.ts"]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "doubao-local-bridge",
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.18.3",
+  "description": "Run Doubao as a local OpenAI-compatible bridge for other AI clients, with local account import and browser login.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qingxuan1231/doudi.git"
+  },
+  "homepage": "https://github.com/qingxuan1231/doudi#readme",
+  "bugs": {
+    "url": "https://github.com/qingxuan1231/doudi/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^22.19.0 || >=24.9.0"
+  },
+  "scripts": {
+    "build": "tsc -p config/tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p config/tsconfig.json --noEmit",
+    "start": "node dist/standalone.js",
+    "standalone": "node dist/standalone.js",
+    "standalone:dev": "node --import tsx src/standalone.ts",
+    "check": "pnpm typecheck && pnpm build",
+    "test:menu": "node --import tsx scripts/smoke-account-menu.mjs",
+    "test:bridge": "node --import tsx scripts/smoke-bridge-credentials.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "doubao",
+    "doubao-work",
+    "llm-adapter",
+    "openai-compatible",
+    "local-ai"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tgz
+*.log
+/state.json
+/login-browser-*/
+.env
+.env.*
+.preview-data/
+test-results/
+/tests/
+playwright-report/
+.DS_Store
